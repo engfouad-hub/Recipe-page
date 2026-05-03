@@ -1,0 +1,140 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F3E5D8;
+    font-family: Outfit;
+    height: 100vh;
+    opacity: 0.8;
+}
+
+main {
+    border: 1px solid #F3E5D8;
+    border-radius: 20px 20px 20px 20px;
+    max-width: 600px;
+    background-color: #FFFFFF;
+    margin: auto;
+    padding: 30px;
+    margin-bottom: 10px;
+}
+
+img {
+    width: 100%;
+    border: 1px solid #FFFFFF;
+    border-radius: 10px 10px 10px 10px;
+}
+figure {
+    margin: 0;
+}
+
+#time {
+    background-color: #FFF7FC;
+    border: 1px solid #FFF7FC;
+    border-radius: 6px 6px 6px 6px;
+    padding: 10px;
+}
+
+#time li::marker{
+    color: #663B4F;
+}
+
+h3 {
+    color: #663B4F;
+}
+
+h2 {
+    color: #693E37;
+}
+
+section li::marker {
+    color: #693E37;
+}
+
+.values {
+    color: #693E37;
+    font-weight: bold;
+    flex: 1;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.property {
+    flex: 1;
+}
+
+section {
+    border-bottom: 1px solid black;
+}
+
+main:last-child {
+    border-bottom: none;
+}
+
+tr {
+    border-bottom: 1px solid black;
+    border-collapse: collapse;
+    width: 100%;
+    display: flex;
+}
+
+tr:last-child {
+    border-bottom: none;
+}
+@font-face {
+    font-family: Outfit;
+    src: url(Outfit-ExtraLight.ttf);
+    font-weight: 200;
+}
+
+@font-face {
+    font-family: Outfit;
+    src: url(Outfit-Light.ttf);
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: Outfit;
+    src: url(Outfit-Medium.ttf);
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: Outfit;
+    src: url(Outfit-Regular.ttf);
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: Outfit;
+    src: url(Outfit-SemiBold.ttf);
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: Outfit;
+    src: url(Outfit-Thin.ttf);
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: Outfit;
+    src: url(Outfit-Black.ttf);
+    font-weight: 900;
+}
+
+@font-face {
+    font-family: Outfit;
+    src: url(Outfit-Bold.ttf);
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: Outfit;
+    src: url(Outfit-ExtraBold.ttf);
+    font-weight: 800;
+}
